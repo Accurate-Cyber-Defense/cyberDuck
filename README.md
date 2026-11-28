@@ -1,2 +1,2 @@
 # cyberDuck
-A game to relax the mind.
+A game to relax your mind.
